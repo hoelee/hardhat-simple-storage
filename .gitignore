@@ -21,3 +21,4 @@ gas-report.txt
 
 # Solidity Coverage
 coverage.json
+coverage
