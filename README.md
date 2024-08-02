@@ -132,5 +132,5 @@ If you found an issue or would like to submit an improvement to this demo projec
 Mr Hoelee is Welcome Web 3.0 Remote Job, Contact Me Immediately Via WhatsApp <a href="https://wa.me/60175885290">+60175885290</a>
 . Or You can email <a href="mailto:me@hoelee.com">me@hoelee.com</a> now. Thanks.
 
-
-
+## 5. Like this project?
+If you are feeling generous, buy me a coffee! - <a href="https://buymeacoffee.com/hoelee">buymeacoffee.com/hoelee</a>
