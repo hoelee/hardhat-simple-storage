@@ -1,0 +1,36 @@
+Arguments: 
+  /home/hoelee/.nvm/versions/node/v16.14.2/bin/node /home/hoelee/.node/corepack/yarn/1.22.15/bin/yarn.js init
+
+PATH: 
+  /home/hoelee/.nvm/versions/node/v16.14.2/bin:/home/hoelee/.vscode-server/bin/f1e16e1e6214d7c44d078b1f0607b2388f29d729/bin/remote-cli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/VMware/VMware Workstation/bin/:/mnt/c/Program Files/Common Files/Oracle/Java/javapath:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/program files (x86)/common files/intel/shared libraries/redist/intel64/compiler:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/system32/wbem:/mnt/c/windows/system32/windowspowershell/v1.0/:/mnt/c/programdata/chocolatey/bin:/mnt/c/windows/system32/openssh/:/mnt/c/program files/microsoft/web platform installer/:/mnt/c/program files/putty/:/mnt/c/program files (x86)/windows kits/10/windows performance toolkit/:/mnt/c/program files (x86)/windows kits/10/microsoft application virtualization/sequencer/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/ProgramData/DockerDesktop/version-bin:/mnt/c/Program Files/MySQL/MySQL Shell 8.0/bin/:/mnt/c/Users/hoelee/AppData/Loca:/mnt/c/Program Files (x86)/dotnet/:/mnt/c/Program Files (x86)/Boxcryptor/bin/:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/Cloudflare/Cloudflare WARP/:/mnt/c/Program Files/nodejs/:/mnt/c/Program Files/Git/cmd:/mnt/c/Users/hoelee/AppData/Local/Programs/Python/Python39-32/Scripts/:/mnt/c/Users/hoelee/AppData/Local/Programs/Python/Python39-32/:/mnt/c/Program Files/MySQL/MySQL Shell 8.0/bin/:/mnt/c/Users/hoelee/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/hoelee/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/hoelee/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/hoelee/AppData/Roaming/npm:/snap/bin
+
+Yarn version: 
+  1.22.15
+
+Node version: 
+  16.14.2
+
+Platform: 
+  linux x64
+
+Trace: 
+  Error: canceled
+      at Interface.<anonymous> (/home/hoelee/.node/corepack/yarn/1.22.15/lib/cli.js:137145:13)
+      at Interface.emit (node:events:526:28)
+      at Interface._ttyWrite (node:readline:1081:16)
+      at ReadStream.onkeypress (node:readline:288:10)
+      at ReadStream.emit (node:events:526:28)
+      at emitKeys (node:internal/readline/utils:358:14)
+      at emitKeys.next (<anonymous>)
+      at ReadStream.onData (node:internal/readline/emitKeypressEvents:61:36)
+      at ReadStream.emit (node:events:526:28)
+      at addChunk (node:internal/streams/readable:315:12)
+
+npm manifest: 
+  No manifest
+
+yarn manifest: 
+  No manifest
+
+Lockfile: 
+  No lockfile
