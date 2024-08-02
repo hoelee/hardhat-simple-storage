@@ -3,7 +3,7 @@ pragma solidity ^0.8.8;
 
 contract SimpleStorage {
     // boolean, uint, int, address, bytes
-    address myAddress = 0xc9445E993dAeA4bA3F1FE1080F0F6f8c46b4d967;
+    address public myAddress = 0xc9445E993dAeA4bA3F1FE1080F0F6f8c46b4d967;
     uint256 public myNumber = 123; // With Getter, Retrieval Need Gas
     string myText = "Hello World";
     //int256 favoriteInt = -5;
@@ -11,8 +11,8 @@ contract SimpleStorage {
     uint256 myDefaultZero; // Initialize default to 0
 
     // Paid
-    function storeMyNumber(uint256 _favariteNumber) public virtual {
-        myNumber = _favariteNumber;
+    function storeMyNumber(uint256 _favoriteNumber) public virtual {
+        myNumber = _favoriteNumber;
         //retrieve();
     }
 

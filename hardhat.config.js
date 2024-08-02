@@ -4,6 +4,7 @@ require("@nomiclabs/hardhat-ethers");
 //require("@nomiclabs/hardhat-etherscan");
 //require("@nomicfoundation/hardhat-verify");
 require("dotenv").config();
+require("./tasks/block-number");
 
 const RPC_URL_SEPOLIA = process.env.SEPOLIA_RPC_URL;
 const PRIVATE_KEY_SEPOLIA = process.env.SEPOLIA_PRIVATE_KEY;
@@ -20,17 +21,20 @@ module.exports = {
         sepolia: {
             url: RPC_URL_SEPOLIA,
             accounts: [PRIVATE_KEY_SEPOLIA],
-            chainID: 11155111,
+            chainId: 11155111,
         },
         ganache: {
             url: RPC_URL_GANACHE,
             accounts: [PRIVATE_KEY_GANACHE],
-            chainID: 5777,
+            chainId: 5777,
         },
     },
     solidity: "0.8.24",
     etherscan: {
         apiKey: ETHERSCAN_API_KEY,
+    },
+    sourcify: {
+        enabled: false,
     },
 };
 
