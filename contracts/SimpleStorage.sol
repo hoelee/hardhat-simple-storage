@@ -5,10 +5,10 @@ contract SimpleStorage {
     // boolean, uint, int, address, bytes
     address public myAddress = 0xc9445E993dAeA4bA3F1FE1080F0F6f8c46b4d967;
     uint256 public myNumber = 123; // With Getter, Retrieval Need Gas
-    string myText = "Hello World";
+    string private myText = "Hello World";
     //int256 favoriteInt = -5;
     //bytes32 favoriteBytes = "cat";
-    uint256 myDefaultZero; // Initialize default to 0
+    uint256 private myDefaultZero; // Initialize default to 0
 
     // Paid
     function storeMyNumber(uint256 _favoriteNumber) public virtual {
