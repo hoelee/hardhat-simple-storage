@@ -1,6 +1,6 @@
 // For Localhost, Hardhat, Ganache Without Price Feed To Get Price Feed
 
-const { ethers, run, network } = require("hardhat");
+const { network } = require("hardhat");
 const {
     developmentChains,
     DECIMALS,
@@ -17,14 +17,14 @@ module.exports = async ({ getNamedAccounts, deployments }) => {
     // Here can chekc with chainId as well
     if (developmentChains.includes(networkName)) {
         log("Local network '" + networkName + "', deploying mocks...");
-        /*
-        await deploy(MockV3Aggregator, {
+
+        await deploy("MockV3Aggregator", {
             contract: "MockV3Aggregator",
             from: deployer,
             log: true,
             args: [DECIMALS, INITIAL_ANSWER],
         });
-        */
+
         log("Mocks deployed!");
         log("=====================================");
     }

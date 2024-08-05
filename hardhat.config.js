@@ -42,7 +42,16 @@ module.exports = {
             chainId: 31337,
         },
     },
-    solidity: "0.8.8",
+    solidity: {
+        compilers: [
+            {
+                version: "0.8.8",
+            },
+            {
+                version: "0.6.6",
+            },
+        ],
+    },
     etherscan: {
         apiKey: ETHERSCAN_API_KEY,
     },
@@ -65,6 +74,7 @@ module.exports = {
     namedAccounts: {
         deployer: {
             default: 0,
+            //4: 1,
         },
         user: {
             default: 1,
