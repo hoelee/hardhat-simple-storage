@@ -7,7 +7,6 @@ require("dotenv").config();
 require("./tasks/block-number");
 require("hardhat-gas-reporter");
 require("solidity-coverage");
-require("ethereum-waffle");
 require("hardhat-deploy");
 
 const RPC_URL_SEPOLIA = process.env.SEPOLIA_RPC_URL || "https://eth-sepolia";
@@ -63,7 +62,6 @@ module.exports = {
         outputFile: "gas-report.txt",
         noColors: true,
     },
-    plugins: ["@nomiclabs/hardhat-waffle"],
     namedAccounts: {
         deployer: {
             default: 0,

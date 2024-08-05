@@ -6,10 +6,6 @@ import "@chainlink/contracts/src/v0.8/shared/interfaces/AggregatorV3Interface.so
 // Why is this a library and not abstract?
 // Why not an interface?
 library PriceConverter {
-    // Sepolia ETH / USD Address
-    // https://docs.chain.link/data-feeds/price-feeds/addresses#Sepolia%20Testnet
-    //0x694AA1769357215DE4FAC081bf1f309aDC325306
-
     // We could make this public, but then we'd have to deploy it
     function getPrice(
         AggregatorV3Interface priceFeed

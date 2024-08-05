@@ -7,7 +7,7 @@
 pragma solidity ^0.8.0;
 
 import "./PriceConverter.sol";
-// Save Gas - constant, immutable
+// Save Gas by using constant, immutable for variables
 
 error NotOwner();
 
