@@ -1,3 +1,4 @@
+// yarn hardhat test
 const { ethers } = require("hardhat");
 const { expect, assert } = require("chai");
 
