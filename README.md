@@ -17,6 +17,9 @@ This project mainly to keep as a reference for future Web 3.0 Developments.
 
 0xc2022b56eBC140B5FebCf9FBaB14c17db4C315C4
 https://sepolia.etherscan.io/address/0xc2022b56eBC140B5FebCf9FBaB14c17db4C315C4#code
+    Via deploy.js
+https://sepolia.etherscan.io/address/0x3a827C119e1D746bb3C7bcbbf95c55246C8CcBdd#code 
+    Via yarn hardhat deploy --network sepolia
 
 ### Public Reported Hacked Code References:
 

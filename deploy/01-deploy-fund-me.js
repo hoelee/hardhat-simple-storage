@@ -8,6 +8,7 @@ const {
     const helperConfig = require("../helper-hardhat-config");
     const networkConfig = helperConfig.networkConfig;
 */
+const { verify } = require("../utils/verify");
 
 /*
 // main function that auto run via hardhat deploy
@@ -17,6 +18,14 @@ function deployFunc() {
     console.log("Hello World!");
 }
 module.exports.default = deployFunc;
+*/
+
+/*
+module.exports = async () => {
+    let contractAddress = "0x3a827C119e1D746bb3C7bcbbf95c55246C8CcBdd";
+    let priceFeedAddress = "0x694AA1769357215DE4FAC081bf1f309aDC325306";
+    await verify(contractAddress, [priceFeedAddress]);
+};
 */
 
 module.exports = async ({ getNamedAccounts, deployments }) => {
@@ -46,20 +55,23 @@ module.exports = async ({ getNamedAccounts, deployments }) => {
 
     log("----------------------------------------------------");
     log("Deploying FundMe Contract and waiting for confirmations...");
+    const argsPriceFeed = [ethUsdPriceFeedAddress];
     const fundMe = await deploy("FundMe", {
         from: deployer,
-        args: [ethUsdPriceFeedAddress],
+        args: argsPriceFeed,
         log: true,
         // we need to wait if on a live network so we can verify properly
         waitConfirmations: network.config.blockConfirmations || 1,
     });
     log(`FundMe deployed at ${fundMe.address}`);
 
+    // If on testnet, then verify smart contract
     if (
         !developmentChains.includes(network.name) &&
         process.env.ETHERSCAN_API_KEY
     ) {
-        await verify(fundMe.address, [ethUsdPriceFeedAddress]);
+        // Verify Code
+        await verify(fundMe.address, argsPriceFeed);
     }
 };
 
